@@ -154,6 +154,7 @@ L["Pick a category to edit its defaults:"] = "选择一个分类以编辑其默�
 L["Play"] = "试听"
 L["Position (%)"] = "位置（%）"
 L["Profile already exists: %s (switch with Active profile, or pick a new name)."] = "配置文件已存在：%s（请用「当前配置文件」切换，或换一个名称）。"
+L["Puts a - at the end of each quest's title line. Click it to fold the quest to its title, and click the + to open it again. A folded quest always shows its +. Shift-click a zone or section header to fold or open every quest under it."] = "在每个任务标题行末尾显示 -，点击即可将任务折叠为仅显示标题，点击 + 则重新展开。已折叠的任务始终显示 +。Shift+点击区域标题或板块标题，可折叠或展开其下所有任务。"
 L["Quest Title Color By Difficulty"] = "按难度着色任务标题"
 L["Quest Title Color Override"] = "强制任务标题颜色"
 L["Replaces the tracker scroll bar's textured thumb (the draggable block) with a flat single-color block. Use the Thumb Color and Thumb Width controls to style it. Off restores the stock Blizzard bar."] = "将追踪框滚动条纹理滑块（可拖动块）替换为纯色扁平滑块。可通过滑块颜色、滑块宽度进行自定义。关闭则恢复暴雪原生滚动条。"
