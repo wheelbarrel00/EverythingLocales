@@ -367,7 +367,7 @@ L["Dungeons and Raids"] = true
 L["Search dungeons and quests"] = true
 L["Type part of a dungeon's name or of one of its quests."] = true
 L["Only quests this character can take"] = true
-L["Leaves out quests for the other faction and for other classes."] = true
+L["Leaves out quests this character can never take, such as the other faction's and other classes'."] = true
 L["Near my level only"] = true
 L["Lists only the dungeons and raids right for your level."] = true
 L["Sets a TomTom waypoint at the dungeon's entrance, or opens the map there without TomTom."] = true
@@ -641,6 +641,7 @@ L["%s — %d quests"] = true
 L["Open or close the options window"] = true
 L["Open the Quest History window"] = true
 L["Look up almost any quest in the game"] = true
+L["Open the dungeon guide"] = true
 L["Recap your current play session in chat"] = true
 L["List the current zone's quest chains in chat"] = true
 L["Show the What's New popup again"] = true
@@ -675,7 +676,6 @@ L["Older versions are on CurseForge"] = true
 L["About"] = true
 
 -- EQ: Options/TabDungeons.lua
-L["Open the dungeon guide"] = true
 L["Every dungeon and raid with its quests in the order you do them: what to unlock first, what to pick up before you go, what you get inside and what follows. Also on /eqs dungeons and from the tracker's right-click menu on a dungeon quest."] = true
 L["Remind me of quests I missed when I enter a dungeon"] = true
 L["As you enter a dungeon, one chat line names the quests for it you could still have picked up outside, with links."] = true
