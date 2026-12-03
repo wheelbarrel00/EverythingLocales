@@ -184,6 +184,7 @@ L["Sets the color of the thin line under each section header. Defaults to the or
 L["Show Options icon on the tracker"] = "追蹤框顯示設置圖標"
 L["Show What's New after an update"] = "更新後顯示更新內容"
 L["Shows a quest's level and type as one short tag in front of its title, such as [60g3!]: g group, with its size, d dungeon, hc heroic, r raid, r10 and r25 its size, de delve, s scenario, pvp player versus player, + elite, ! daily, !! weekly. The type shows even with Show quest type tags off, and the level only while Show quest level prefix is on."] = "將任務的等級和類型合成標題前的一個簡短標簽，例如 [60g3!]：g 組隊（含人數），d 地城，hc 英雄，r 團隊副本，r10 和 r25 為其人數，de 探究，s 場景，pvp 玩家對戰，+ 精英，! 每日，!! 每週。即使關閉【顯示任務類型標簽】也會顯示類型，等級僅在開啟【顯示任務等級前綴】時顯示。"
+L["Shows how many quests are in your quest log and how many it can hold, such as 14/25, at the left end of the tracker's button bar. It turns red when your log is full. Off by default."] = "在追蹤框按鈕欄左端顯示任務日誌中的任務數量和上限，例如 14/25。任務日誌已滿時變為紅色。預設關閉。"
 L["Shows the \"!\" + count on objective mobs."] = "目標怪物姓名板顯示感嘆號與進度計數。"
 L["Shows the What's New window once after each update. You can always reopen it from the About tab or with /ed whatsnew."] = "每次更新後顯示一次更新內容視窗。你可以隨時透過「關於」頁面或 /ed whatsnew 重新開啟。"
 L["Sizes the section headers (Quests, Campaign, and so on) independently of the quest text. Added on top of the Font Size above: the default 4 keeps headers at their current size, lower shrinks them (handy on a low UI scale), higher enlarges them."] = "板塊標題（任務、戰役等）字號獨立於任務文本。疊加上方基礎大小；預設4維持現有大小；數值降低可縮小（適合UI縮放較低場景）；數值提高則放大。"
