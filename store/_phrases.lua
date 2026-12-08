@@ -854,6 +854,10 @@ L["Hide tracker in cities and inns"] = true
 L["Hides the tracker while you are resting, in a city or an inn, and brings it back when you leave."] = true
 L["Hide tracker when no quests are showing"] = true
 L["Hides the whole tracker while you have no quest or campaign rows, and brings it back the moment you accept one. Nothing else keeps it on screen by itself, including world quests, achievements, the zone progress bar, and the delve or scenario panel."] = true
+L["Minimize tracker in combat"] = true
+L["Minimizes the tracker to its button bar while you are in combat and expands it again when you leave. Expanding it yourself during the fight keeps it open. Hide tracker in combat wins over this."] = true
+L["Minimize tracker in instances"] = true
+L["Minimizes the tracker to its button bar inside any instance and expands it again when you leave. Expanding it yourself inside keeps it open."] = true
 L["Auto-track accepted quests"] = true
 L["Matches Blizzard's default."] = true
 L["Keep focused quest after relog"] = true
@@ -1077,6 +1081,8 @@ L["Show the button bar at the bottom of the tracker"] = true
 L["Moves the bar along the top of the tracker, the one you drag it by, with the cogwheel and the other buttons on it, to the bottom edge beside the corner grip. The quests then start at the very top, so the tracker can sit flush against the top of the screen. Off by default."] = true
 L["Show the buttons only on mouseover"] = true
 L["Hides the cogwheel, the sort and filter buttons, the quest log count and any buttons other addons add to the tracker until you point at the bar they sit on, at the top or the bottom of the tracker. Off by default."] = true
+L["Show the minimize button on the tracker"] = true
+L["A small button at the right end of the tracker's button bar that minimizes the tracker to that bar, and expands it again. Right-clicking the bar, the key binding and /eqot minimize do the same. The tracker stays minimized on this character until you expand it. Off by default."] = true
 L["Button Size"] = true
 L["How big the cogwheel, the sort and filter buttons and any buttons other addons add to the tracker's button bar are. The bar is sized to fit them, and the quest log count's text grows with larger buttons. 13 is the default."] = true
 L["Clicking and Focus"] = true
@@ -1453,6 +1459,7 @@ L["Follow next quest"] = true
 L["Follow previous quest"] = true
 L["Follow the closest quest"] = true
 L["Use the followed quest's item"] = true
+L["Minimize or expand the tracker"] = true
 
 -- EQOT: Core/Init.lua
 L["Copy the link below (it's pre-selected \226\128\148 just press Ctrl+C):"] = true
@@ -1556,6 +1563,9 @@ L["No"] = true
 L["Quest Item Buttons"] = true
 L["Delve and Scenario Spells"] = true
 
+-- EQOT: UI/Minimize.lua
+L["You cannot expand the tracker in combat while a quest item or spell button is out."] = true
+
 -- EQOT: UI/QuestieCoexist.lua
 L["Questie's own quest tracker is on screen alongside this one.\n\nHide Questie's tracker? You can change this later on the General tab. This only hides the frame, and leaves Questie's settings and tracked quests alone."] = true
 L["Hide it"] = true
@@ -1632,6 +1642,8 @@ L["Select all"] = true
 L["Deselect all"] = true
 L["Zones"] = true
 L["Open the options panel"] = true
+L["Expand the tracker"] = true
+L["Minimize the tracker"] = true
 L["Tracker locked"] = true
 L["Use /eqot unlock to move it."] = true
 L["Drag to move. Open the options to resize."] = true
@@ -1662,6 +1674,9 @@ L["Join our Discord"] = true
 L["Click to copy the invite link."] = true
 L["Plays the currently selected sound."] = true
 L["Clear"] = true
+L["Search settings"] = true
+L["No settings match"] = true
+L["Search results"] = true
 L["Press Ctrl+C to copy, then Escape to close."] = true
 L["Close"] = true
 L["None"] = true
@@ -1699,7 +1714,7 @@ L["Position"] = true
 L["Click a tag to add it:"] = true
 L["Inserts %s"] = true
 L["Unlock Frames"] = true
-L["Unlock every lane and ready box so you can drag them into place. Backgrounds show while unlocked; lock again to hide the chrome and let clicks pass through."] = true
+L["Unlock every lane, ready box and bar frame so you can drag them into place, or right-click one to open its settings. Backgrounds show while unlocked. Lock again to hide the chrome and let clicks pass through."] = true
 L["Test"] = true
 L["Stop Test"] = true
 
@@ -1777,8 +1792,10 @@ L["Keep Shown While Running"] = true
 L["With Auto-hide Frames on, keeps this lane's background, border, and markers visible out of combat for as long as a cooldown is still traveling on it, then hides them again once the lane empties. Override Autohide wins over this, and this option is ignored while Unlock Frames is on."] = true
 L["Secondary Tracking"] = true
 L["Primary Tracking"] = true
+L["Fills the whole lane like a progress bar that follows your main-hand swing timer. None turns it off. Uses the ST color and texture below."] = true
 L["Fills the whole lane like a progress bar for a recurring timer. GCD follows your global cooldown; Swing follows your main-hand swing timer; None turns it off. Uses the ST color and texture below."] = true
 L["Reverse Primary"] = true
+L["A second tracking bar, separate from Primary Tracking, that slides along the lane with your main-hand swing timer. None turns it off. Its size and color are the ST (Secondary Tracking) options below."] = true
 L["A second tracking bar, separate from Primary Tracking. GCD or Swing; None turns it off. Its size and color are the ST (Secondary Tracking) options below."] = true
 L["Reverse Secondary"] = true
 L["ST Width"] = true
@@ -1956,6 +1973,7 @@ L["Pinned"] = true
 L["Imp + Pin"] = true
 L["No harmful effects discovered yet.\nThe effects you put on a target are listed here as you apply them."] = true
 L["This category is switched off, so none of its cooldowns show on a lane or a bar, or pop a ready box.\nTick Track this category above to switch it on."] = true
+L["No buffs seen yet.\nA buff is listed here once it has been up on you, and stays listed after a /reload."] = true
 L["No spells discovered yet for this category.\nLog in or /reload to populate the list."] = true
 L["Spell %d"] = true
 L["Find a cooldown"] = true
@@ -1993,7 +2011,7 @@ L["Harmful effects you put on a target are detected automatically as you apply t
 L["A target's debuff cannot be identified in combat, so Cooldown Master learns which of your abilities applies which effect out of combat, from what lands just after you cast.\n\nSince 12.1 the game withholds that too, so an effect it has not already learned cannot be picked up at all. /cm offlearn tells you when your client is withholding it rather than leaving you guessing, and where the game still allows learning, it walks you through one ability at a time - type /cm offlearn, cast the ability, let combat end, then /cm offlearn stop. Anything already learned keeps tracking normally."] = true
 L["Learning your offensives"] = true
 L["Offensives is turned off"] = true
-L["This category tracks the harmful effects you put on your target - damage-over-time effects, and debuffs like stuns - so each one travels a lane and pops a ready box when it drops. Nothing in this category is tracked while it is switched off - tick Track this category above to switch it on.\n\n"] = true
+L["This category tracks the harmful effects you put on your target - damage-over-time effects, and debuffs like stuns - so each one travels a lane and pops a ready box when it drops. Nothing in this category is tracked while it is switched off - tick Track this category above to switch it on."] = true
 L["Spell cast"] = true
 L["Aura gained"] = true
 L["New Custom"] = true
@@ -2045,6 +2063,9 @@ L["not a valid import string"] = true
 L["could not decompress"] = true
 L["could not read profile data"] = true
 L["not a Cooldown Master profile string"] = true
+L["There is no backup yet. One is saved before every import, reset, copy or delete."] = true
+L["Restore profile \"%1$s\" as it was %2$s ago and switch to it?"] = true
+L["Restored profile \"%s\"."] = true
 L["Enter a profile name first."] = true
 L["Already on profile: %s"] = true
 L["Profile already exists: %s (switch to it in the list, or pick a new name)."] = true
@@ -2059,6 +2080,7 @@ L["Import"] = true
 L["Import failed: %s"] = true
 L["invalid string"] = true
 L["Imported into profile \"%s\"."] = true
+L["This string was exported on %s, so its settings for single spells may not match this client."] = true
 L["Copy"] = true
 L["Switch"] = true
 L["(no auto-switch)"] = true
@@ -2070,12 +2092,14 @@ L["Name for the new (empty) profile:"] = true
 L["Duplicate Current"] = true
 L["Name for the copy of the current profile:"] = true
 L["Export"] = true
+L["Restore Backup"] = true
+L["Undoes the last import, reset, copy or delete. Each of those first saves the profile it changes, and restoring brings that profile back and switches to it. What a restore replaces is saved the same way, so a restore can be undone too."] = true
 L["Reset current profile to defaults"] = true
 
 -- CDM: UI/SettingsAbout.lua
 L["Open or close the options window (or /cdmaster)"] = true
-L["Lock the lane frames"] = true
-L["Unlock the lane frames for moving"] = true
+L["Lock every lane, ready box and bar frame"] = true
+L["Unlock every lane, ready box and bar frame for moving"] = true
 L["Toggle sample cooldowns (set them up in Global > Test Mode)"] = true
 L["Reset the current profile to defaults"] = true
 L["Print the version and game flavor"] = true
@@ -2134,6 +2158,14 @@ L["Ready %d"] = true
 -- CDM: UI/Bars.lua
 L["Bar %d"] = true
 
+-- CDM: Core/Compat.lua
+L["WoW Forever"] = true
+L["Retail (Midnight)"] = true
+L["Classic Era"] = true
+L["TBC Classic"] = true
+L["MoP Classic"] = true
+L["Unknown"] = true
+
 -- CDM: Core/Constants.lua
 L["Mixed"] = true
 L["Spells"] = true
@@ -2156,16 +2188,15 @@ L["Right-click"] = true
 L["%s to toggle test."] = true
 L["Middle-click"] = true
 
+-- CDM: Core/Engine.lua
+L["Test mode: this category is hidden in Filters, so nothing will show."] = true
+
 -- CDM: Core/Init.lua
 L["Welcome! Type /cdmaster to open the options panel."] = true
-L["Frames %s."] = true
-L["locked"] = true
-L["unlocked"] = true
 L["Settings reset to defaults."] = true
 L["Version %1$s on %2$s"] = true
-L["Test mode: %s"] = true
-L["on"] = true
-L["off"] = true
+L["Test mode on."] = true
+L["Test mode off."] = true
 
 -- CDM: Core/Tags.lua
 L["Spell"] = true
