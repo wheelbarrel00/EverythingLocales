@@ -181,6 +181,7 @@ L["A profile with that name already exists."] = "같은 이름의 프로필이 �
 L["A profile with that name already exists. Overwrite it with the imported settings?"] = "같은 이름의 프로필이 이미 있습니다. 가져온 설정으로 덮어쓸까요?"
 L["A profile with that name already exists. Replace it with this preset?"] = "같은 이름의 프로필이 이미 있습니다. 이 프리셋으로 바꿀까요?"
 L["A quest ready to turn in shows one line in place of its finished objectives, saying where to hand it in when the game says, or that it is ready for turn-in. A failed quest shows that it failed. On by default. Compact Mode's short finished line shows Ready for turn-in even with this box off."] = "완료 가능한 퀘스트는 완료한 목표 대신 한 줄을 표시합니다. 게임이 알려 주면 반납할 곳을, 그렇지 않으면 완료 가능하다는 것을 보여줍니다. 실패한 퀘스트는 실패했다고 표시합니다. 기본은 켜짐. '컴팩트 모드'의 짧은 완료 줄은 이 설정이 꺼져 있어도 완료 가능하다고 표시합니다."
+L["A quest that ends this one is already done."] = "이 퀘스트를 끝내는 퀘스트를 이미 완료했습니다."
 L["A quest that would flag you for PvP is left for you to accept, so the game can ask you to confirm it first."] = "수락하면 PvP가 활성화되는 퀘스트는 게임이 먼저 확인을 요청할 수 있도록 직접 수락하게 남겨 둡니다."
 L["A quest this breadcrumb leads to is already done or in your log."] = "이 안내 퀘스트가 안내하는 퀘스트를 이미 완료했거나 퀘스트 일지에 가지고 있습니다."
 L["A second tracking bar, separate from Primary Tracking, that slides along the lane with your main-hand swing timer. None turns it off. Its size and color are the ST (Secondary Tracking) options below."] = "주 추적과는 별개인 두 번째 추적 막대로, 주장비 공격 주기에 맞춰 레인을 따라 움직입니다. 없음은 끕니다. 크기와 색상은 아래의 보조 추적 설정을 따릅니다."
