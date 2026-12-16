@@ -47,6 +47,8 @@ L["While you hold this key, EQ does not accept, hand in, decline or join quests 
 L["General"] = true
 L["Warn when you skip a breadcrumb quest"] = true
 L["A breadcrumb quest sends you to another quest giver, and the game stops offering it once you take the quest it leads to. If you take that quest while you could still have done the breadcrumb, a line in chat names the breadcrumb you skipped."] = true
+L["Warn before accepting a quest that closes a breadcrumb"] = true
+L["Before you accept a quest that would close a breadcrumb quest you can still pick up, a card beside the quest window names the breadcrumb and where to get it. While this is on, auto-accept and joining a group member's quest leave such a quest for you to accept."] = true
 L["Show minimap button"] = true
 L["Options Window Scale"] = true
 L["Resizes this Everything Quests options window only. It does not change the quest tracker or anything shown in the game world. The new size applies when you let go of the slider."] = true
@@ -539,6 +541,15 @@ L["Player"] = true
 
 -- EQ: Modules/MapPOI/Available.lua
 L["|cffEBB706EQ|r: by accepting %s, you skipped its breadcrumb quest %s, which is no longer offered."] = true
+
+-- EQ: Modules/MapPOI/BreadcrumbCard.lua
+L["%s, from %s in %s"] = true
+L["%s, in %s"] = true
+L["Everything Quests will not accept this quest for you."] = true
+L["Breadcrumbs still open"] = true
+L["Breadcrumb still open"] = true
+L["Accepting %s closes breadcrumb quests you can still pick up:"] = true
+L["Accepting %s closes a breadcrumb quest you can still pick up:"] = true
 
 -- EQ: Modules/MapPOI/Pin.lua
 L["Dungeon entrance"] = true
@@ -1488,6 +1499,7 @@ L["Follow next quest"] = true
 L["Follow previous quest"] = true
 L["Follow the closest quest"] = true
 L["Use the followed quest's item"] = true
+L["Move the gamepad cursor into the tracker"] = true
 L["Minimize or expand the tracker"] = true
 
 -- EQOT: Core/Init.lua
@@ -1579,6 +1591,12 @@ L["commands:"] = true
 
 -- EQOT: UI/Dialog.lua
 L["OK"] = true
+
+-- EQOT: UI/GamepadNav.lua
+L["The Gamepad UI is off."] = true
+L["You cannot move the gamepad cursor into the tracker while in combat."] = true
+L["The tracker is hidden."] = true
+L["The tracker is minimized."] = true
 
 -- EQOT: UI/GamepadPrompt.lua
 L["The Gamepad UI was switched, so the quest tracker should switch too. Reload the interface now?"] = true
