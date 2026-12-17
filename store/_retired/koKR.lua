@@ -276,6 +276,7 @@ L["Which lane this cooldown travels in. Default follows this category's Default 
 L["While inside a delve, tracks the two bonus-chest objectives - Nemesis Strongbox packs and the Sanctified Banner - so you know you've grabbed the extra loot before pulling the boss."] = "구렁 안에서 추가 상자 목표 두 가지 - 숙적의 금고 무리와 축성된 깃발 - 를 추적해, 우두머리를 끌기 전에 추가 전리품을 챙겼는지 알 수 있게 해 줍니다."
 L["Wind pulses out from the middle in wide slices that kill outright. Stand in one of the small gaps between them."] = "중앙에서 넓은 구역으로 바람이 퍼져 나가며 즉사시킵니다. 그 사이의 좁은 빈틈 중 하나에 서세요."
 L["Wind pulses out from the middle. Stand in one of the small slices with no wind. The wide ones kill outright."] = "중앙에서 바람이 퍼져 나갑니다. 바람이 없는 좁은 구역 중 하나에 서세요. 넓은 구역은 즉사합니다."
+L["You are using the Gamepad UI. The game's own quest tracker works with a controller, and this one does not yet."] = "게임패드 UI를 사용 중입니다. 게임 자체 퀘스트 추적기는 컨트롤러로 조작할 수 있지만 이 추적기는 아직 그렇지 않습니다."
 L["You have enough Undercoins to purchase a Beacon!"] = "봉화를 구매할 만큼 지하의 주화가 있습니다!"
 L["Your first kill also grants 30 Hero Mistcrests, which do not count toward the season maximum."] = "첫 처치 시 영웅 안개문장 30개도 함께 주어지며, 이 수량은 시즌 최대치에 포함되지 않습니다."
 L["|cffEBB706EQ Chain Guide:|r found quest |cffffffff%d|r%s — jumping to its chain."] = "|cffEBB706EQ 연계 가이드:|r 퀘스트 |cffffffff%d|r%s을 찾았습니다 - 해당 연계로 이동."

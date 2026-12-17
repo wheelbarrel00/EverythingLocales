@@ -1602,7 +1602,7 @@ L["The tracker is minimized."] = true
 L["The Gamepad UI was switched, so the quest tracker should switch too. Reload the interface now?"] = true
 L["Reload"] = true
 L["Not now"] = true
-L["You are using the Gamepad UI. The game's own quest tracker works with a controller, and this one does not yet."] = true
+L["You are using the Gamepad UI. The game's own quest tracker works with a controller. This one can be reached with LB, RB and Up on the D-pad, but has not been tested with a controller yet."] = true
 L["Use the game's quest tracker while the Gamepad UI is on? The interface reloads. You can change this later on the General tab."] = true
 L["No"] = true
 

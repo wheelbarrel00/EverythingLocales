@@ -273,6 +273,7 @@ L["Which lane this cooldown travels in. Default follows this category's Default 
 L["While inside a delve, tracks the two bonus-chest objectives - Nemesis Strongbox packs and the Sanctified Banner - so you know you've grabbed the extra loot before pulling the boss."] = "在地下堡中追踪两个额外宝箱目标 - 死敌保险箱的怪物组和 Sanctified Banner - 让你在开首领之前确认额外战利品都已到手。"
 L["Wind pulses out from the middle in wide slices that kill outright. Stand in one of the small gaps between them."] = "狂风从中心以宽扇区向外扩散，会直接秒杀。站进它们之间的一个小空隙。"
 L["Wind pulses out from the middle. Stand in one of the small slices with no wind. The wide ones kill outright."] = "狂风从中心向外扩散。站进其中一个没有风的小扇区。宽的扇区会直接秒杀。"
+L["You are using the Gamepad UI. The game's own quest tracker works with a controller, and this one does not yet."] = "你正在使用手柄界面。游戏自带的任务追踪器支持手柄，而本追踪器暂不支持。"
 L["You have enough Undercoins to purchase a Beacon!"] = "你的地渊币足够购买一个 Beacon 了！"
 L["Your first kill also grants 30 Hero Mistcrests, which do not count toward the season maximum."] = "首次击杀还会额外给予 30 个 Hero Mistcrests，且不计入赛季上限。"
 L["|cffEBB706EQ Chain Guide:|r found quest |cffffffff%d|r%s — jumping to its chain."] = "|cffEBB706EQ任务链向导：|r找到任务 |cffffffff%d|r%s — 跳转至该任务链。"
