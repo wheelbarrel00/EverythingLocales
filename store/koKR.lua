@@ -1601,6 +1601,7 @@ L["Only list quests that can be picked up on the map you are standing in."] = "�
 L["Only quests this character can take"] = "이 캐릭터가 수락할 수 있는 퀘스트만"
 L["Only show entries with an objective on your current map. Entries whose provider cannot tell are always shown. While To-Do Mode is on, its picked count decides this instead."] = "현재 지도에 목표가 있는 항목만 표시합니다. 제공자가 판별할 수 없는 항목은 항상 표시됩니다. '할 일 모드'가 켜져 있으면 대신 선택한 개수가 이를 정합니다."
 L["Only show markers for quests you are tracking"] = "추적 중인 퀘스트의 표식만 표시"
+L["Only show quests your quest log lists under your current zone. With Everything Quests installed, quests with something left to do in your zone and finished quests you turn in there show too. While To-Do Mode is on, its picked count decides this instead."] = "퀘스트 일지의 현재 지역 머리글 아래에 있는 퀘스트만 표시합니다. Everything Quests가 설치되어 있으면 현재 지역에서 할 일이 남은 퀘스트와 현재 지역에서 반납하는 완료 퀘스트도 표시합니다. '할 일 모드'가 켜져 있으면 대신 선택한 개수가 이를 정합니다."
 L["Only the group leader can list."] = "파티장만 등록할 수 있습니다."
 L["Only two mechanics need covering, and Valeera can take exactly one of them. Give her whichever you cannot cover yourself:"] = "처리해야 할 메커니즘은 두 가지뿐이고, 발리라는 그중 정확히 하나를 맡을 수 있습니다. 직접 감당할 수 없는 쪽을 그녀에게 맡기세요:"
 L["Only used while you are in a tank specialization, and only a small amount of physical damage. Nothing to plan around."] = "방어 전담 전문화일 때만 사용하며, 물리 피해량도 적습니다. 따로 대비할 것은 없습니다."

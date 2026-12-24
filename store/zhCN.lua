@@ -1601,6 +1601,7 @@ L["Only list quests that can be picked up on the map you are standing in."] = "�
 L["Only quests this character can take"] = "仅显示此角色可接取的任务"
 L["Only show entries with an objective on your current map. Entries whose provider cannot tell are always shown. While To-Do Mode is on, its picked count decides this instead."] = "仅显示在当前地图有目标的任务；无法判定位置的任务会始终显示。开启“待办模式”时，改由所选计数决定。"
 L["Only show markers for quests you are tracking"] = "仅显示已追踪任务的标记"
+L["Only show quests your quest log lists under your current zone. With Everything Quests installed, quests with something left to do in your zone and finished quests you turn in there show too. While To-Do Mode is on, its picked count decides this instead."] = "仅显示任务日志中列在当前区域下的任务。安装 Everything Quests 后，在当前区域还有事要做的任务，以及要在当前区域提交的已完成任务，也会显示。开启“待办模式”时，改由所选计数决定。"
 L["Only the group leader can list."] = "只有队长才能发布招募。"
 L["Only two mechanics need covering, and Valeera can take exactly one of them. Give her whichever you cannot cover yourself:"] = "需要处理的机制只有两个，而 Valeera 恰好只能接手其中一个。把你自己顾不上的那个交给她："
 L["Only used while you are in a tank specialization, and only a small amount of physical damage. Nothing to plan around."] = "只有你处于坦克专精时才会使用，而且物理伤害很低。不需要特别应对。"
