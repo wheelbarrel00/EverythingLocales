@@ -2017,7 +2017,7 @@ L["Serpentogenesis spawns Lesser Venomborne adds. Kill them before the next cast
 L["Session Completions:"] = "세션 완료 횟수:"
 L["Session Tracker"] = "세션 추적"
 L["Set a custom World Quests height"] = "전역 퀘스트 높이 사용자 지정"
-L["Set a key for \"Target nearest quest mob\" in the game's Key Bindings, under Everything Quests. It targets the nearest creature you still need for a quest in your log. With this ticked it also puts a skull over that creature. In a raid only the leader or an assistant can mark."] = "게임의 단축키 설정에서 Everything Quests 아래의 \"가장 가까운 퀘스트 몹 대상 지정\"에 키를 지정하세요. 퀘스트 일지의 퀘스트에 아직 필요한 가장 가까운 대상을 지정합니다. 이 옵션을 켜면 그 대상 위에 해골 표시도 합니다. 공격대에서는 공격대장이나 부공격대장만 표시할 수 있습니다."
+L["Set a key for \"Target nearest quest mob\" in the game's Key Bindings, under Everything Quests. It targets the nearest creature you still need for a quest in your log. Nearest goes by Everything Quests' quest data, not by where creatures stand right now. With this ticked it also puts a skull over that creature. In a raid only the leader or an assistant can mark."] = "게임의 단축키 설정에서 Everything Quests 아래의 \"가장 가까운 퀘스트 몹 대상 지정\"에 키를 지정하세요. 퀘스트 일지의 퀘스트에 아직 필요한 가장 가까운 대상을 지정합니다. 가까운 정도는 대상이 지금 서 있는 위치가 아니라 Everything Quests의 퀘스트 데이터를 기준으로 합니다. 이 옵션을 켜면 그 대상 위에 해골 표시도 합니다. 공격대에서는 공격대장이나 부공격대장만 표시할 수 있습니다."
 L["Set All"] = "일괄 적용"
 L["Set All Waypoints"] = "좌표 모두 설정"
 L["Set every cooldown in %s to follow the category default for %s? Any per-spell choice for that setting is cleared."] = "%1$s의 모든 쿨다운에서 %2$s 설정을 분류 기본값으로 되돌릴까요? 해당 설정의 주문별 선택은 모두 지워집니다."

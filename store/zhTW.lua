@@ -2017,7 +2017,7 @@ L["Serpentogenesis spawns Lesser Venomborne adds. Kill them before the next cast
 L["Session Completions:"] = "本次連線完成："
 L["Session Tracker"] = "連線統計"
 L["Set a custom World Quests height"] = "設置世界任務自定義高度"
-L["Set a key for \"Target nearest quest mob\" in the game's Key Bindings, under Everything Quests. It targets the nearest creature you still need for a quest in your log. With this ticked it also puts a skull over that creature. In a raid only the leader or an assistant can mark."] = "在遊戲的按鍵設定中，於 Everything Quests 下為【選取最近的任務怪物】設定按鍵。它會選取你任務日誌中的任務仍需要的最近生物。勾選此項後，它還會在該生物頭頂放上骷髏標記。在團隊中只有團隊隊長或助理可以標記。"
+L["Set a key for \"Target nearest quest mob\" in the game's Key Bindings, under Everything Quests. It targets the nearest creature you still need for a quest in your log. Nearest goes by Everything Quests' quest data, not by where creatures stand right now. With this ticked it also puts a skull over that creature. In a raid only the leader or an assistant can mark."] = "在遊戲的按鍵設定中，於 Everything Quests 下為【選取最近的任務怪物】設定按鍵。它會選取你任務日誌中的任務仍需要的最近生物。【最近】以 Everything Quests 的任務資料為準，而不是生物目前所在的位置。勾選此項後，它還會在該生物頭頂放上骷髏標記。在團隊中只有團隊隊長或助理可以標記。"
 L["Set All"] = "全部套用"
 L["Set All Waypoints"] = "設定全部路徑點"
 L["Set every cooldown in %s to follow the category default for %s? Any per-spell choice for that setting is cleared."] = "將 %s 中的每個冷卻都設為跟隨該分類的【%s】預設值？該設定下所有單一法術的選擇都會被清除。"
